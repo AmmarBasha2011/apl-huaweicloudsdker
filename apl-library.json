@@ -1,20 +1,20 @@
 {
-  "name": "huaweicloudsdker",
-  "package": "huaweicloudsdker",
-  "version": "1.0.0",
-  "title": "مكتبة huaweicloudsdker — مكتبة huaweicloudsdker للغة APL للغة APL",
-  "description": "مكتبة huaweicloudsdker للغة APL. كلمات عربية للغة APL تلف حزمة huaweicloudsdker.",
-  "entry": "huaweicloudsdker_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "huaweicloudsdker"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "huaweicloudsdker"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-huaweicloudsdker"
+ "name": "huaweicloudsdker",
+ "package": "huaweicloudsdker",
+ "version": "1.0.0",
+ "title": "مكتبة huaweicloudsdker للغة APL",
+ "description": "مكتبة huaweicloudsdker للغة APL. كلمات عربية للغة APL تلف حزمة huaweicloudsdker.",
+ "entry": "huaweicloudsdker_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "huaweicloudsdker"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "huaweicloudsdker"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-huaweicloudsdker"
 }
