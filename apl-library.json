@@ -3,7 +3,7 @@
  "package": "huaweicloudsdker",
  "version": "1.0.0",
  "title": "مكتبة huaweicloudsdker للغة APL",
- "description": "مكتبة huaweicloudsdker للغة APL. كلمات عربية للغة APL تلف حزمة huaweicloudsdker.",
+ "description": "إدارة موجّهات المؤسسات ER من هواوي بأسماء عربية: إنشاء المسارات والمناطق.",
  "entry": "huaweicloudsdker_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
